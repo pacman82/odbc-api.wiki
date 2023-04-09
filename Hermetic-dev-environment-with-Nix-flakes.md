@@ -102,5 +102,4 @@ Now add add [editor-integration](https://github.com/direnv/direnv/wiki#editor-in
 
 Also check out:
 
-- https://github.com/nix-community/lorri
-- https://github.com/nix-community/nix-direnv
+- https://github.com/direnv/direnv/wiki/Nix
